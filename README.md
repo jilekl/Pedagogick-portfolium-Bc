@@ -1,7 +1,6 @@
 Pedagogické portfolio <br>
 Magisterské studium <br>
-Bc. Lucie Bryndová (D41758) <br>
-Katedra technické a informační výchovy <br>
+Bc. Lukáš Jílek (D260928) <br>
 Pedagogická fakulta, UPOL
 
-__Zde budou vaše vlastní údaje__
+
